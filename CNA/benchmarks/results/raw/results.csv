@@ -1,0 +1,42 @@
+format,model,metric,value,unit,metadata
+cna,tiny,compress_time_ms,3099.6804,ms,{}
+cna,tiny,decompress_time_ms,334.73195,ms,"{""std"": 5.58744999999999}"
+cna,tiny,file_size_bytes,78912538.0,bytes,{}
+cna,tiny,compression_ratio,1.156157567761919,x,{}
+cna,tiny,size_reduction_pct,13.506599110379703,%,{}
+safetensors,tiny,compress_time_ms,1009.9163000000001,ms,{}
+safetensors,tiny,decompress_time_ms,281.71270000000004,ms,"{""std"": 0.6239999999999952}"
+safetensors,tiny,file_size_bytes,182474928.0,bytes,{}
+safetensors,tiny,compression_ratio,0.4999882942822698,x,{}
+safetensors,tiny,size_reduction_pct,-100.00468239671369,%,{}
+cna_zstd,tiny,compress_time_ms,335.30944999999997,ms,"{""std"": 5.256949999999989}"
+cna_zstd,tiny,decompress_time_ms,138.58145,ms,"{""std"": 2.1922500000000014}"
+cna_zstd,tiny,file_size_bytes,83885130.0,bytes,{}
+cna_zstd,tiny,compression_ratio,1.0876221804746562,x,{}
+cna_sparse_rle,tiny,compress_time_ms,5433.34685,ms,"{""tensor"": ""embed_tokens.weight""}"
+cna_sparse_rle,tiny,decompress_time_ms,1270.12975,ms,"{""tensor"": ""embed_tokens.weight""}"
+cna_codebook,tiny,compress_time_ms,4921.0517500000005,ms,{}
+cna,tiny,cold_load_time_ms,315.63175,ms,"{""std"": 5.132749999999987}"
+cna,tiny,lazy_load_time_ms,0.8355,ms,"{""std"": 0.015199999999999991}"
+cna,tiny,partial_load_time_ms,206.31695,ms,"{""std"": 8.40625, ""num_tensors"": 4}"
+cna,tiny,load_throughput_mbs,238.4324794100474,MB/s,{}
+safetensors,tiny,cold_load_time_ms,253.6073,ms,"{""std"": 9.863500000000002}"
+safetensors,tiny,lazy_load_time_ms,0.35025,ms,"{""std"": 0.028349999999999986}"
+safetensors,tiny,partial_load_time_ms,129.13615,ms,"{""std"": 4.30565, ""num_tensors"": 4}"
+safetensors,tiny,load_throughput_mbs,686.1855010548974,MB/s,{}
+cna,tiny,sequential_read_time_ms,313.81960000000004,ms,"{""std"": 1.3925000000000125, ""num_tensors"": 39}"
+cna,tiny,sequential_throughput_mbs,239.80930678973596,MB/s,{}
+cna,tiny,random_access_time_ms,13.45383,ms,"{""std"": 3.2162999999999897, ""num_accesses"": 20}"
+cna,tiny,first_n_stream_time_ms,95.9696,ms,"{""fraction"": 0.01, ""n_tensors"": 1}"
+cna,tiny,first_n_stream_time_ms,97.02525,ms,"{""fraction"": 0.05, ""n_tensors"": 1}"
+cna,tiny,first_n_stream_time_ms,192.43705,ms,"{""fraction"": 0.1, ""n_tensors"": 3}"
+cna,tiny,first_n_stream_time_ms,218.6563,ms,"{""fraction"": 0.25, ""n_tensors"": 9}"
+cna,tiny,first_n_stream_time_ms,307.5257,ms,"{""fraction"": 1.0, ""n_tensors"": 39}"
+safetensors,tiny,sequential_read_time_ms,172.17315000000002,ms,"{""std"": 1.1179499999999933, ""num_tensors"": 39}"
+safetensors,tiny,sequential_throughput_mbs,1010.7362978587524,MB/s,{}
+safetensors,tiny,random_access_time_ms,4.3152025,ms,"{""std"": 1.6020499999999984, ""num_accesses"": 20}"
+safetensors,tiny,first_n_stream_time_ms,60.27605,ms,"{""fraction"": 0.01, ""n_tensors"": 1}"
+safetensors,tiny,first_n_stream_time_ms,63.8173,ms,"{""fraction"": 0.05, ""n_tensors"": 1}"
+safetensors,tiny,first_n_stream_time_ms,117.04115,ms,"{""fraction"": 0.1, ""n_tensors"": 3}"
+safetensors,tiny,first_n_stream_time_ms,139.29505,ms,"{""fraction"": 0.25, ""n_tensors"": 9}"
+safetensors,tiny,first_n_stream_time_ms,177.45585,ms,"{""fraction"": 1.0, ""n_tensors"": 39}"

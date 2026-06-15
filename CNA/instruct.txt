@@ -1,0 +1,164 @@
+# CNA Phase 2 — Real-World Validation and Optimization
+
+You are continuing development of the Compact Neural Archive (CNA) project.
+
+Current status:
+
+* Core CNA format implemented.
+* Reader and writer implemented.
+* ZSTD, Sparse RLE, Delta Encoding, Codebook compression implemented.
+* Adaptive mixed-precision quantization implemented.
+* SafeTensors conversion implemented.
+* Benchmark framework exists.
+* Current benchmarks only use synthetic models.
+
+Your mission is NOT to add random features.
+
+Your mission is to determine whether CNA is genuinely competitive with GGUF, EXL2, GPTQ, and AWQ on real-world models.
+
+## Primary Goal
+
+Transform CNA from a format prototype into a rigorously evaluated model storage system.
+
+---
+
+# Phase 1: Benchmark Real Models
+
+Create benchmark pipelines for:
+
+* TinyLlama-1.1B
+* Qwen2.5-0.5B
+* Qwen2.5-1.5B
+* SmolLM2
+* Phi-3 Mini
+
+For each model:
+
+1. Download original SafeTensors version.
+2. Convert to CNA.
+3. Measure:
+
+   * Final file size
+   * Compression ratio
+   * Conversion time
+   * Full load time
+   * Lazy metadata load time
+   * Random tensor access latency
+   * Sequential load throughput
+   * Peak RAM during loading
+
+Generate markdown reports automatically.
+
+---
+
+# Phase 2: Compression Analysis
+
+For every tensor in each model:
+
+Measure:
+
+* Sparsity
+* Entropy
+* Delta similarity to neighboring layers
+* Quantization sensitivity
+
+Produce statistics showing:
+
+* Which compression scheme was selected
+* Why it was selected
+* Resulting compression gain
+
+Create visualizations.
+
+Goal:
+
+Determine whether CNA's automatic selection system is actually making intelligent choices.
+
+---
+
+# Phase 3: GGUF Comparison
+
+Implement direct comparison against:
+
+* GGUF Q4_K_M
+* GGUF Q3_K_M
+* GGUF Q2_K
+
+Compare:
+
+* Size
+* Load speed
+* Memory footprint
+
+Output tables automatically.
+
+This is the most important benchmark in the entire project.
+
+---
+
+# Phase 4: Profiling Bottlenecks
+
+Profile reader performance.
+
+Measure:
+
+* mmap overhead
+* decompression overhead
+* tensor lookup overhead
+* metadata parsing overhead
+* random access penalties
+
+Generate flamegraphs and timing breakdowns.
+
+Identify the top 3 bottlenecks.
+
+---
+
+# Phase 5: New Compression Research
+
+Do NOT implement immediately.
+
+Instead investigate:
+
+1. Block Floating Point (BLOCK_FP)
+2. Layer-shared codebooks
+3. Transformer-specific tensor packing
+4. Activation-aware quantization metadata
+5. Chunked streaming format
+
+For each idea:
+
+Estimate:
+
+* Expected compression gain
+* Complexity
+* Risk
+* Engineering effort
+
+Produce a recommendation report before implementation.
+
+---
+
+# Deliverables
+
+Generate:
+
+1. Real benchmark results.
+2. Performance dashboards.
+3. Compression analysis reports.
+4. Bottleneck analysis.
+5. Roadmap recommendations.
+
+Success criterion:
+
+Demonstrate one of the following:
+
+A) CNA achieves at least 20% smaller files than GGUF at comparable quality.
+
+OR
+
+B) CNA achieves comparable size with significantly better loading characteristics.
+
+If neither is true, identify why and propose architectural changes.
+
+Focus on evidence, measurement, and optimization rather than feature expansion.

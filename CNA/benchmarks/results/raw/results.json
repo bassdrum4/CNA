@@ -1,0 +1,398 @@
+[
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "compress_time_ms",
+    "value": 3099.6804,
+    "unit": "ms",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "decompress_time_ms",
+    "value": 334.73195,
+    "unit": "ms",
+    "metadata": {
+      "std": 5.58744999999999
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "file_size_bytes",
+    "value": 78912538.0,
+    "unit": "bytes",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "compression_ratio",
+    "value": 1.156157567761919,
+    "unit": "x",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "size_reduction_pct",
+    "value": 13.506599110379703,
+    "unit": "%",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "compress_time_ms",
+    "value": 1009.9163000000001,
+    "unit": "ms",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "decompress_time_ms",
+    "value": 281.71270000000004,
+    "unit": "ms",
+    "metadata": {
+      "std": 0.6239999999999952
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "file_size_bytes",
+    "value": 182474928.0,
+    "unit": "bytes",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "compression_ratio",
+    "value": 0.4999882942822698,
+    "unit": "x",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "size_reduction_pct",
+    "value": -100.00468239671369,
+    "unit": "%",
+    "metadata": {}
+  },
+  {
+    "format": "cna_zstd",
+    "model": "tiny",
+    "metric": "compress_time_ms",
+    "value": 335.30944999999997,
+    "unit": "ms",
+    "metadata": {
+      "std": 5.256949999999989
+    }
+  },
+  {
+    "format": "cna_zstd",
+    "model": "tiny",
+    "metric": "decompress_time_ms",
+    "value": 138.58145,
+    "unit": "ms",
+    "metadata": {
+      "std": 2.1922500000000014
+    }
+  },
+  {
+    "format": "cna_zstd",
+    "model": "tiny",
+    "metric": "file_size_bytes",
+    "value": 83885130.0,
+    "unit": "bytes",
+    "metadata": {}
+  },
+  {
+    "format": "cna_zstd",
+    "model": "tiny",
+    "metric": "compression_ratio",
+    "value": 1.0876221804746562,
+    "unit": "x",
+    "metadata": {}
+  },
+  {
+    "format": "cna_sparse_rle",
+    "model": "tiny",
+    "metric": "compress_time_ms",
+    "value": 5433.34685,
+    "unit": "ms",
+    "metadata": {
+      "tensor": "embed_tokens.weight"
+    }
+  },
+  {
+    "format": "cna_sparse_rle",
+    "model": "tiny",
+    "metric": "decompress_time_ms",
+    "value": 1270.12975,
+    "unit": "ms",
+    "metadata": {
+      "tensor": "embed_tokens.weight"
+    }
+  },
+  {
+    "format": "cna_codebook",
+    "model": "tiny",
+    "metric": "compress_time_ms",
+    "value": 4921.0517500000005,
+    "unit": "ms",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "cold_load_time_ms",
+    "value": 315.63175,
+    "unit": "ms",
+    "metadata": {
+      "std": 5.132749999999987
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "lazy_load_time_ms",
+    "value": 0.8355,
+    "unit": "ms",
+    "metadata": {
+      "std": 0.015199999999999991
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "partial_load_time_ms",
+    "value": 206.31695,
+    "unit": "ms",
+    "metadata": {
+      "std": 8.40625,
+      "num_tensors": 4
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "load_throughput_mbs",
+    "value": 238.4324794100474,
+    "unit": "MB/s",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "cold_load_time_ms",
+    "value": 253.6073,
+    "unit": "ms",
+    "metadata": {
+      "std": 9.863500000000002
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "lazy_load_time_ms",
+    "value": 0.35025,
+    "unit": "ms",
+    "metadata": {
+      "std": 0.028349999999999986
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "partial_load_time_ms",
+    "value": 129.13615,
+    "unit": "ms",
+    "metadata": {
+      "std": 4.30565,
+      "num_tensors": 4
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "load_throughput_mbs",
+    "value": 686.1855010548974,
+    "unit": "MB/s",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "sequential_read_time_ms",
+    "value": 313.81960000000004,
+    "unit": "ms",
+    "metadata": {
+      "std": 1.3925000000000125,
+      "num_tensors": 39
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "sequential_throughput_mbs",
+    "value": 239.80930678973596,
+    "unit": "MB/s",
+    "metadata": {}
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "random_access_time_ms",
+    "value": 13.45383,
+    "unit": "ms",
+    "metadata": {
+      "std": 3.2162999999999897,
+      "num_accesses": 20
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 95.9696,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.01,
+      "n_tensors": 1
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 97.02525,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.05,
+      "n_tensors": 1
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 192.43705,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.1,
+      "n_tensors": 3
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 218.6563,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.25,
+      "n_tensors": 9
+    }
+  },
+  {
+    "format": "cna",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 307.5257,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 1.0,
+      "n_tensors": 39
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "sequential_read_time_ms",
+    "value": 172.17315000000002,
+    "unit": "ms",
+    "metadata": {
+      "std": 1.1179499999999933,
+      "num_tensors": 39
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "sequential_throughput_mbs",
+    "value": 1010.7362978587524,
+    "unit": "MB/s",
+    "metadata": {}
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "random_access_time_ms",
+    "value": 4.3152025,
+    "unit": "ms",
+    "metadata": {
+      "std": 1.6020499999999984,
+      "num_accesses": 20
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 60.27605,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.01,
+      "n_tensors": 1
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 63.8173,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.05,
+      "n_tensors": 1
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 117.04115,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.1,
+      "n_tensors": 3
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 139.29505,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 0.25,
+      "n_tensors": 9
+    }
+  },
+  {
+    "format": "safetensors",
+    "model": "tiny",
+    "metric": "first_n_stream_time_ms",
+    "value": 177.45585,
+    "unit": "ms",
+    "metadata": {
+      "fraction": 1.0,
+      "n_tensors": 39
+    }
+  }
+]
